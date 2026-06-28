@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Selyn Gems</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+</head>
+<body>
+
+<nav>
+  <div class="logo">
+    <i class="ti ti-diamond logo-icon" aria-hidden="true"></i>
+    <div><div class="logo-name">Selyn Gems</div><div class="logo-tagline">Gems & Jewellery</div></div>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="shop.html" class="active">Shop</a>
+    <a href="articles.html">Articles</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <i class="ti ti-search nav-icon" aria-label="Search"></i>
+    <i class="ti ti-shopping-cart nav-icon" aria-label="Cart"></i>
+    <a href="contact.html#order" class="btn btn-gold">Order via email</a>
+  </div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Shop</span></div>
+  <h1>Our Collection</h1>
+  <p>අපේ රත්නාබරණ එකතුව — Authentic Ceylon gems & handcrafted jewellery</p>
+</div>
+
+<section class="section">
+  <div class="shop-layout">
+    <div class="filter-panel">
+      <div class="filter-title"><i class="ti ti-adjustments" aria-hidden="true"></i> Filters</div>
+      <div class="filter-group">
+        <h4>Category</h4>
+        <label class="filter-option"><input type="checkbox" checked> Loose Gems</label>
+        <label class="filter-option"><input type="checkbox" checked> Rings</label>
+        <label class="filter-option"><input type="checkbox" checked> Necklaces</label>
+        <label class="filter-option"><input type="checkbox" checked> Earrings</label>
+        <label class="filter-option"><input type="checkbox" checked> Bracelets</label>
+      </div>
+      <div class="filter-group">
+        <h4>Gem type</h4>
+        <label class="filter-option"><input type="checkbox" checked> Blue Sapphire</label>
+        <label class="filter-option"><input type="checkbox" checked> Ruby</label>
+        <label class="filter-option"><input type="checkbox" checked> Emerald</label>
+        <label class="filter-option"><input type="checkbox"> Yellow Sapphire</label>
+        <label class="filter-option"><input type="checkbox"> Alexandrite</label>
+      </div>
+      <div class="filter-group">
+        <h4>Price range</h4>
+        <label class="filter-option"><input type="radio" name="price" checked> All prices</label>
+        <label class="filter-option"><input type="radio" name="price"> Under Rs. 25,000</label>
+        <label class="filter-option"><input type="radio" name="price"> Rs. 25,000–75,000</label>
+        <label class="filter-option"><input type="radio" name="price"> Above Rs. 75,000</label>
+      </div>
+      <div class="filter-group">
+        <h4>Metal</h4>
+        <label class="filter-option"><input type="checkbox" checked> Gold (18K)</label>
+        <label class="filter-option"><input type="checkbox" checked> Silver</label>
+        <label class="filter-option"><input type="checkbox"> Platinum</label>
+      </div>
+    </div>
+
+    <div>
+      <div class="shop-header">
+        <div class="shop-count">Showing 12 of 123 products</div>
+        <div class="shop-sort">
+          <select aria-label="Sort by">
+            <option>Sort: Featured</option>
+            <option>Price: Low to High</option>
+            <option>Price: High to Low</option>
+            <option>Newest first</option>
+          </select>
+        </div>
+      </div>
+      <div class="shop-grid" id="productGrid"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo" style="margin-bottom:10px">
+        <i class="ti ti-diamond" style="font-size:20px;color:#B5902A" aria-hidden="true"></i>
+        <div><div class="logo-name">Selyn Gems</div><div class="logo-tagline">Gems & Jewellery</div></div>
+      </div>
+      <div class="footer-desc">Authentic Ceylon gems and handcrafted jewellery.</div>
+    </div>
+    <div class="footer-col"><h4>Shop</h4><a href="shop.html">All products</a><a href="#">Loose gems</a><a href="#">Rings</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About us</a><a href="articles.html">Articles</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Help</h4><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Privacy</a></div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Selyn Gems · All rights reserved</div>
+    <div class="footer-pay"><span class="pay-badge">PayHere</span><span class="pay-badge">Bank Transfer</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"><i class="ti ti-check" aria-hidden="true"></i><span id="toastMsg"></span></div>
+
+<script>
+const products = [
+  { name:'Ceylon Blue Sapphire', meta:'Natural · 2.5 ct · Unheated', price:'Rs. 85,000', bg:'#EBF4FF', color:'#185FA5' },
+  { name:'Ruby Gold Ring', meta:'18K Gold · Ring', price:'Rs. 42,000', bg:'#FBEAF0', color:'#993556' },
+  { name:'Emerald Pendant', meta:'Silver · Necklace', price:'Rs. 28,500', bg:'#EAF3DE', color:'#3B6D11', badge:'NEW' },
+  { name:'Yellow Topaz Earrings', meta:'Gold · Earrings', price:'Rs. 19,000', bg:'#FAEEDA', color:'#854F0B' },
+  { name:'Star Ruby', meta:'Natural · 3.1 ct', price:'Rs. 120,000', bg:'#FBEAF0', color:'#993556' },
+  { name:'Alexandrite Ring', meta:'18K Gold · Ring', price:'Rs. 95,000', bg:'#EAF3DE', color:'#3B6D11', badge:'RARE' },
+  { name:'Pink Sapphire Set', meta:'Silver · Necklace + Earrings', price:'Rs. 34,000', bg:'#FBEAF0', color:'#993556' },
+  { name:'Cat\'s Eye', meta:'Natural · 4.2 ct', price:'Rs. 68,000', bg:'#FAEEDA', color:'#854F0B' },
+  { name:'Blue Topaz Bracelet', meta:'Silver · Bracelet', price:'Rs. 16,500', bg:'#EBF4FF', color:'#185FA5' },
+  { name:'Padparadscha Sapphire', meta:'Natural · 1.8 ct', price:'Rs. 210,000', bg:'#FBEAF0', color:'#993556', badge:'RARE' },
+  { name:'Moonstone Pendant', meta:'Sterling Silver', price:'Rs. 12,000', bg:'#EBF4FF', color:'#185FA5' },
+  { name:'Garnet Gold Ring', meta:'18K Gold · Ring', price:'Rs. 23,500', bg:'#FBEAF0', color:'#993556' },
+];
+
+const grid = document.getElementById('productGrid');
+products.forEach(p => {
+  grid.innerHTML += `
+  <div class="product-card">
+    <div class="product-img" style="background:${p.bg}">
+      <i class="ti ti-diamond" style="color:${p.color};font-size:48px" aria-hidden="true"></i>
+    </div>
+    <div class="product-info">
+      <div class="product-name">${p.name}${p.badge ? `<span class="badge-new">${p.badge}</span>` : ''}</div>
+      <div class="product-meta">${p.meta}</div>
+      <div class="product-footer">
+        <span class="product-price">${p.price}</span>
+        <button class="add-btn" onclick="addToCart('${p.name}')" aria-label="Add to cart">+</button>
+      </div>
+    </div>
+  </div>`;
+});
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  document.getElementById('toastMsg').textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+function addToCart(name) { showToast(name + ' added to cart!'); }
+</script>
+</body>
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selyn Gems — Gems & Jewellery Sri Lanka</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <i class="ti ti-diamond logo-icon" aria-hidden="true"></i>
+    <div>
+      <div class="logo-name">Selyn Gems</div>
+      <div class="logo-tagline">Gems & Jewellery</div>
+    </div>
+  </div>
+  <div class="nav-links">
+    <a href="index.html" class="active">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="articles.html">Articles</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <div class="nav-actions">
+    <i class="ti ti-search nav-icon" aria-label="Search"></i>
+    <i class="ti ti-shopping-cart nav-icon" aria-label="Cart"></i>
+    <a href="contact.html#order" class="btn btn-gold">Order via email</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">Ceylon's Finest · ලංකාවේ හොඳම</div>
+    <h1>Rare <span>Gems</span> &<br>Handcrafted<br>Jewellery</h1>
+    <p>Authentic Ceylon sapphires, rubies, emeralds, and handmade gold jewellery. Direct from Sri Lanka's finest gem traders.<br><span style="color:#999;font-size:13px">දිරිය ගල් හා සත්‍ය ලංකාවේ ස්වර්ණාභරණ</span></p>
+    <div class="hero-btns">
+      <a href="shop.html" class="btn btn-gold btn-lg">Browse shop &nbsp;<i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+      <a href="contact.html#order" class="btn btn-outline btn-lg">Place an order</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="gem-card">
+      <i class="ti ti-diamond" style="color:#185FA5" aria-hidden="true"></i>
+      <span>Blue Sapphire</span>
+    </div>
+    <div class="gem-card">
+      <i class="ti ti-diamond" style="color:#993556" aria-hidden="true"></i>
+      <span>Ruby</span>
+    </div>
+    <div class="gem-card">
+      <i class="ti ti-diamond" style="color:#3B6D11" aria-hidden="true"></i>
+      <span>Emerald</span>
+    </div>
+    <div class="gem-card">
+      <i class="ti ti-diamond" style="color:#B5902A" aria-hidden="true"></i>
+      <span>Yellow Sapphire</span>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section">
+  <div class="section-header">
+    <div>
+      <div class="section-title">Shop by category</div>
+      <div class="section-sub">වර්ගය අනුව සොයන්න</div>
+    </div>
+    <a href="shop.html" class="view-all">View all <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+  </div>
+  <div class="cats-grid">
+    <a href="shop.html?cat=gems" class="cat-card">
+      <div class="cat-icon"><i class="ti ti-diamond" style="color:#185FA5" aria-hidden="true"></i></div>
+      <div class="cat-name">Loose Gems</div>
+      <div class="cat-count">48 items</div>
+    </a>
+    <a href="shop.html?cat=rings" class="cat-card">
+      <div class="cat-icon"><i class="ti ti-circle" style="color:#B5902A" aria-hidden="true"></i></div>
+      <div class="cat-name">Rings</div>
+      <div class="cat-count">32 items</div>
+    </a>
+    <a href="shop.html?cat=necklaces" class="cat-card">
+      <div class="cat-icon"><i class="ti ti-heart" style="color:#993556" aria-hidden="true"></i></div>
+      <div class="cat-name">Necklaces</div>
+      <div class="cat-count">24 items</div>
+    </a>
+    <a href="shop.html?cat=earrings" class="cat-card">
+      <div class="cat-icon"><i class="ti ti-star" style="color:#854F0B" aria-hidden="true"></i></div>
+      <div class="cat-name">Earrings</div>
+      <div class="cat-count">19 items</div>
+    </a>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="section section-alt">
+  <div class="section-header">
+    <div>
+      <div class="section-title">Featured products</div>
+      <div class="section-sub">තෝරාගත් ස්වර්ණාභරණ</div>
+    </div>
+    <a href="shop.html" class="view-all">View all <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+  </div>
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-img" style="background:#EBF4FF"><i class="ti ti-diamond" style="color:#185FA5;font-size:48px" aria-hidden="true"></i></div>
+      <div class="product-info">
+        <div class="product-name">Ceylon Blue Sapphire</div>
+        <div class="product-meta">Natural · 2.5 ct · Unheated</div>
+        <div class="product-footer">
+          <span class="product-price">Rs. 85,000</span>
+          <button class="add-btn" onclick="addToCart('Ceylon Blue Sapphire')" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#FBEAF0"><i class="ti ti-diamond" style="color:#993556;font-size:48px" aria-hidden="true"></i></div>
+      <div class="product-info">
+        <div class="product-name">Ruby Gold Ring</div>
+        <div class="product-meta">18K Gold · Ring</div>
+        <div class="product-footer">
+          <span class="product-price">Rs. 42,000</span>
+          <button class="add-btn" onclick="addToCart('Ruby Gold Ring')" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#EAF3DE"><i class="ti ti-diamond" style="color:#3B6D11;font-size:48px" aria-hidden="true"></i></div>
+      <div class="product-info">
+        <div class="product-name">Emerald Pendant <span class="badge-new">NEW</span></div>
+        <div class="product-meta">Silver · Necklace</div>
+        <div class="product-footer">
+          <span class="product-price">Rs. 28,500</span>
+          <button class="add-btn" onclick="addToCart('Emerald Pendant')" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img" style="background:#FAEEDA"><i class="ti ti-diamond" style="color:#854F0B;font-size:48px" aria-hidden="true"></i></div>
+      <div class="product-info">
+        <div class="product-name">Yellow Topaz Set</div>
+        <div class="product-meta">Gold · Earrings</div>
+        <div class="product-footer">
+          <span class="product-price">Rs. 19,000</span>
+          <button class="add-btn" onclick="addToCart('Yellow Topaz Set')" aria-label="Add to cart">+</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section">
+  <div class="section-header">
+    <div>
+      <div class="section-title">Why choose Selyn Gems</div>
+      <div class="section-sub">ඇයි අපව තෝරාගන්නේ</div>
+    </div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="why-icon"><i class="ti ti-certificate" aria-hidden="true"></i></div>
+      <div class="why-title">Certified & Authentic</div>
+      <div class="why-desc">All gems come with GIA/GGT certification. 100% natural, untreated Ceylon stones guaranteed.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="ti ti-truck-delivery" aria-hidden="true"></i></div>
+      <div class="why-title">Island-wide Delivery</div>
+      <div class="why-desc">Safe and insured delivery across Sri Lanka. International shipping available on request.</div>
+    </div>
+    <div class="why-card">
+      <div class="why-icon"><i class="ti ti-shield-check" aria-hidden="true"></i></div>
+      <div class="why-title">30-Day Return Policy</div>
+      <div class="why-desc">Not satisfied? Return within 30 days for a full refund. No questions asked.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES PREVIEW -->
+<section class="section section-alt">
+  <div class="section-header">
+    <div>
+      <div class="section-title">Latest articles</div>
+      <div class="section-sub">රත්නාබරණ ගැන දැනගන්න</div>
+    </div>
+    <a href="articles.html" class="view-all">All articles <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+  </div>
+  <div class="articles-grid">
+    <a href="articles.html" class="article-card">
+      <div class="article-thumb" style="background:#EBF4FF"><i class="ti ti-diamond" style="color:#185FA5;font-size:40px" aria-hidden="true"></i></div>
+      <div class="article-body">
+        <div class="article-tag">Gems</div>
+        <div class="article-title">How to identify a genuine Ceylon Blue Sapphire</div>
+        <div class="article-date">June 10, 2025</div>
+      </div>
+    </a>
+    <a href="articles.html" class="article-card">
+      <div class="article-thumb" style="background:#FAEEDA"><i class="ti ti-sparkles" style="color:#854F0B;font-size:40px" aria-hidden="true"></i></div>
+      <div class="article-body">
+        <div class="article-tag">Care</div>
+        <div class="article-title">Caring for your gold jewellery — tips from our experts</div>
+        <div class="article-date">May 28, 2025</div>
+      </div>
+    </a>
+    <a href="articles.html" class="article-card">
+      <div class="article-thumb" style="background:#EAF3DE"><i class="ti ti-world" style="color:#3B6D11;font-size:40px" aria-hidden="true"></i></div>
+      <div class="article-body">
+        <div class="article-tag">History</div>
+        <div class="article-title">Sri Lanka's gem mining history — from ancient kingdoms to today</div>
+        <div class="article-date">May 15, 2025</div>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- ORDER VIA EMAIL -->
+<section class="section" id="order">
+  <div class="order-wrap">
+    <div class="order-info">
+      <h2>Order via email<br><span style="color:#B5902A">ඊමේල් ඇණවුම</span></h2>
+      <p>Place your order directly via email — simple, safe, and personal. We'll confirm within 24 hours with payment details.</p>
+      <div class="order-steps">
+        <div class="order-step">
+          <div class="step-num">1</div>
+          <div class="step-text">Fill in the form with your details and item</div>
+        </div>
+        <div class="order-step">
+          <div class="step-num">2</div>
+          <div class="step-text">We confirm availability and send payment info</div>
+        </div>
+        <div class="order-step">
+          <div class="step-num">3</div>
+          <div class="step-text">Make payment — bank transfer, card, or PayHere</div>
+        </div>
+        <div class="order-step">
+          <div class="step-num">4</div>
+          <div class="step-text">We deliver to your doorstep, safely packaged</div>
+        </div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Place your order</h3>
+      <form id="orderForm" onsubmit="submitOrder(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full name / නම</label>
+            <input type="text" placeholder="Your full name" required>
+          </div>
+          <div class="form-group">
+            <label>Phone / දුරකථනය</label>
+            <input type="tel" placeholder="07X XXX XXXX" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email address / ඊමේල්</label>
+          <input type="email" placeholder="your@email.com" required>
+        </div>
+        <div class="form-group">
+          <label>Item / නිෂ්පාදනය</label>
+          <input type="text" placeholder="e.g. Ceylon Blue Sapphire 2ct" required>
+        </div>
+        <div class="form-group">
+          <label>Delivery address / ලිපිනය</label>
+          <input type="text" placeholder="Your address" required>
+        </div>
+        <div class="form-group">
+          <label>Message / පණිවිඩය (optional)</label>
+          <textarea placeholder="Any special requirements or questions..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send order &nbsp;<i class="ti ti-send" aria-hidden="true"></i></button>
+        <div class="form-note">We'll reply within 24 hours · Your info is kept private</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo" style="margin-bottom:10px">
+        <i class="ti ti-diamond" style="font-size:20px;color:#B5902A" aria-hidden="true"></i>
+        <div>
+          <div class="logo-name">Selyn Gems</div>
+          <div class="logo-tagline">Gems & Jewellery</div>
+        </div>
+      </div>
+      <div class="footer-desc">Authentic Ceylon gems and handcrafted jewellery. Trusted by customers across Sri Lanka and worldwide since 2008.</div>
+      <div class="footer-social">
+        <div class="social-btn"><i class="ti ti-brand-facebook" aria-label="Facebook"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-instagram" aria-label="Instagram"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-whatsapp" aria-label="WhatsApp"></i></div>
+        <div class="social-btn"><i class="ti ti-brand-youtube" aria-label="YouTube"></i></div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <a href="shop.html">All products</a>
+      <a href="shop.html?cat=gems">Loose gems</a>
+      <a href="shop.html?cat=rings">Rings</a>
+      <a href="shop.html?cat=necklaces">Necklaces</a>
+      <a href="shop.html?cat=earrings">Earrings</a>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="about.html">About us</a>
+      <a href="articles.html">Articles</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact.html#order">Order</a>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <a href="#">Shipping policy</a>
+      <a href="#">Return policy</a>
+      <a href="#">Privacy policy</a>
+      <a href="#">Gem certification</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 Selyn Gems · All rights reserved · Ratnapura, Sri Lanka</div>
+    <div class="footer-pay">
+      <span class="pay-badge">PayHere</span>
+      <span class="pay-badge">Bank Transfer</span>
+      <span class="pay-badge">Visa / MC</span>
+    </div>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+  <i class="ti ti-check" aria-hidden="true"></i>
+  <span id="toastMsg">Added to cart!</span>
+</div>
+
+<script>
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  document.getElementById('toastMsg').textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 3000);
+}
+function addToCart(name) {
+  showToast(name + ' added to cart!');
+}
+function submitOrder(e) {
+  e.preventDefault();
+  showToast('Order sent! We\'ll reply within 24 hours.');
+  e.target.reset();
+}
+</script>
+</body>
+</html>

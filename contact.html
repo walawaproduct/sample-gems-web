@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact & Order — Selyn Gems</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+</head>
+<body>
+<nav>
+  <div class="logo"><i class="ti ti-diamond logo-icon" aria-hidden="true"></i><div><div class="logo-name">Selyn Gems</div><div class="logo-tagline">Gems & Jewellery</div></div></div>
+  <div class="nav-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html" class="active">Contact</a></div>
+  <div class="nav-actions"><i class="ti ti-search nav-icon" aria-label="Search"></i><i class="ti ti-shopping-cart nav-icon" aria-label="Cart"></i><a href="#order" class="btn btn-gold">Order via email</a></div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Contact</span></div>
+  <h1>Contact Us</h1>
+  <p>අප හා සම්බන්ධ වන්න — Get in touch with our team</p>
+</div>
+
+<section class="section">
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h2>We'd love to hear from you</h2>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="ti ti-map-pin" aria-hidden="true"></i></div>
+        <div><div class="contact-label">Address</div><div class="contact-value">No. 45, Gem Street, Ratnapura,<br>Sri Lanka 70000</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="ti ti-phone" aria-hidden="true"></i></div>
+        <div><div class="contact-label">Phone / WhatsApp</div><div class="contact-value">+94 71 234 5678</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="ti ti-mail" aria-hidden="true"></i></div>
+        <div><div class="contact-label">Email</div><div class="contact-value">orders@selyngems.lk</div></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon"><i class="ti ti-clock" aria-hidden="true"></i></div>
+        <div><div class="contact-label">Business hours</div><div class="contact-value">Mon – Sat: 9:00 AM – 6:00 PM<br>Sunday: 10:00 AM – 3:00 PM</div></div>
+      </div>
+      <div class="map-placeholder">
+        <i class="ti ti-map" aria-hidden="true"></i>
+        <span>Map — Ratnapura, Sri Lanka</span>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Send us a message</h3>
+      <form onsubmit="submitContact(event)">
+        <div class="form-group"><label>Full name</label><input type="text" placeholder="Your name" required></div>
+        <div class="form-group"><label>Email</label><input type="email" placeholder="your@email.com" required></div>
+        <div class="form-group"><label>Subject</label><input type="text" placeholder="How can we help?"></div>
+        <div class="form-group"><label>Message</label><textarea placeholder="Your message..." style="min-height:120px"></textarea></div>
+        <button type="submit" class="form-submit">Send message <i class="ti ti-send" aria-hidden="true"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER SECTION -->
+<section class="section section-alt" id="order">
+  <div class="order-wrap">
+    <div class="order-info">
+      <h2>Order via email<br><span style="color:#B5902A">ඊමේල් ඇණවුම</span></h2>
+      <p>Place your order directly — simple, safe, and personal. We confirm within 24 hours with full payment details and invoice.</p>
+      <div class="order-steps">
+        <div class="order-step"><div class="step-num">1</div><div class="step-text">Fill in the form with your details and item</div></div>
+        <div class="order-step"><div class="step-num">2</div><div class="step-text">We confirm availability and send payment info</div></div>
+        <div class="order-step"><div class="step-num">3</div><div class="step-text">Pay via bank transfer, card, or PayHere</div></div>
+        <div class="order-step"><div class="step-num">4</div><div class="step-text">We deliver safely to your doorstep</div></div>
+      </div>
+      <div style="margin-top:24px;padding:16px;background:#fff;border:1px solid #e8e8e8;border-radius:10px">
+        <div style="font-size:12px;font-weight:600;color:#B5902A;margin-bottom:10px;letter-spacing:0.5px">PAYMENT METHODS</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap">
+          <span style="font-size:12px;padding:5px 12px;border:1px solid #e8e8e8;border-radius:6px;color:#555">PayHere</span>
+          <span style="font-size:12px;padding:5px 12px;border:1px solid #e8e8e8;border-radius:6px;color:#555">Bank Transfer</span>
+          <span style="font-size:12px;padding:5px 12px;border:1px solid #e8e8e8;border-radius:6px;color:#555">Visa / Mastercard</span>
+          <span style="font-size:12px;padding:5px 12px;border:1px solid #e8e8e8;border-radius:6px;color:#555">Cash on Delivery</span>
+        </div>
+      </div>
+    </div>
+    <div class="form-card">
+      <h3>Place your order</h3>
+      <form onsubmit="submitOrder(event)">
+        <div class="form-row">
+          <div class="form-group"><label>Full name / නම *</label><input type="text" placeholder="Your full name" required></div>
+          <div class="form-group"><label>Phone / දුරකථනය *</label><input type="tel" placeholder="07X XXX XXXX" required></div>
+        </div>
+        <div class="form-group"><label>Email / ඊමේල් *</label><input type="email" placeholder="your@email.com" required></div>
+        <div class="form-group"><label>Item / නිෂ්පාදනය *</label><input type="text" placeholder="e.g. Ceylon Blue Sapphire 2ct" required></div>
+        <div class="form-group"><label>Quantity</label><input type="number" placeholder="1" min="1" value="1"></div>
+        <div class="form-group">
+          <label>Preferred payment</label>
+          <select>
+            <option>Bank Transfer</option>
+            <option>PayHere (Card/Online)</option>
+            <option>Cash on Delivery</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Delivery address / ලිපිනය *</label><input type="text" placeholder="Your full address" required></div>
+        <div class="form-group"><label>Message / පණිවිඩය</label><textarea placeholder="Special requirements, questions, or custom requests..."></textarea></div>
+        <button type="submit" class="form-submit">Send order <i class="ti ti-send" aria-hidden="true"></i></button>
+        <div class="form-note">We reply within 24 hours · Your info is kept strictly private</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo" style="margin-bottom:10px"><i class="ti ti-diamond" style="font-size:20px;color:#B5902A" aria-hidden="true"></i><div><div class="logo-name">Selyn Gems</div><div class="logo-tagline">Gems & Jewellery</div></div></div><div class="footer-desc">Authentic Ceylon gems and handcrafted jewellery since 2008.</div></div>
+    <div class="footer-col"><h4>Shop</h4><a href="shop.html">All products</a><a href="#">Loose gems</a><a href="#">Rings</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About us</a><a href="articles.html">Articles</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Help</h4><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Privacy</a></div>
+  </div>
+  <div class="footer-bottom"><div class="footer-copy">© 2025 Selyn Gems · All rights reserved</div><div class="footer-pay"><span class="pay-badge">PayHere</span><span class="pay-badge">Bank Transfer</span></div></div>
+</footer>
+
+<div class="toast" id="toast"><i class="ti ti-check" aria-hidden="true"></i><span id="toastMsg"></span></div>
+<script>
+function showToast(msg){const t=document.getElementById('toast');document.getElementById('toastMsg').textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),3000);}
+function submitOrder(e){e.preventDefault();showToast("Order sent! We'll reply within 24 hours.");e.target.reset();}
+function submitContact(e){e.preventDefault();showToast("Message sent! We'll get back to you soon.");e.target.reset();}
+</script>
+</body>
+</html>

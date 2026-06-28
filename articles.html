@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Articles — Selyn Gems</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
+<style>
+.articles-full { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.article-full-card { background:#fff; border:1px solid #e8e8e8; border-radius:14px; overflow:hidden; transition:box-shadow 0.2s; cursor:pointer; }
+.article-full-card:hover { box-shadow:0 4px 16px rgba(0,0,0,0.09); }
+.article-full-thumb { height:160px; display:flex; align-items:center; justify-content:center; font-size:52px; border-bottom:1px solid #e8e8e8; }
+.article-full-body { padding:18px; }
+.article-full-tag { font-size:10px; letter-spacing:1.5px; text-transform:uppercase; color:#B5902A; font-weight:600; margin-bottom:8px; }
+.article-full-title { font-size:14px; font-weight:600; color:#1a1a1a; line-height:1.5; margin-bottom:8px; }
+.article-full-excerpt { font-size:12px; color:#6b6b6b; line-height:1.6; margin-bottom:12px; }
+.article-meta { display:flex; align-items:center; justify-content:space-between; }
+.article-date { font-size:11px; color:#999; }
+.article-read { font-size:11px; color:#B5902A; display:flex; align-items:center; gap:3px; }
+.tag-filter { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:24px; }
+.tag-btn { padding:6px 14px; border-radius:20px; border:1px solid #e8e8e8; font-size:12px; color:#6b6b6b; background:#fff; cursor:pointer; transition:all 0.2s; }
+.tag-btn.active, .tag-btn:hover { background:#B5902A; color:#fff; border-color:#B5902A; }
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo"><i class="ti ti-diamond logo-icon" aria-hidden="true"></i><div><div class="logo-name">Selyn Gems</div><div class="logo-tagline">Gems & Jewellery</div></div></div>
+  <div class="nav-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="articles.html" class="active">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+  <div class="nav-actions"><i class="ti ti-search nav-icon" aria-label="Search"></i><i class="ti ti-shopping-cart nav-icon" aria-label="Cart"></i><a href="contact.html#order" class="btn btn-gold">Order via email</a></div>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb"><a href="index.html">Home</a> › <span>Articles</span></div>
+  <h1>Gem & Jewellery Articles</h1>
+  <p>රත්නාබරණ ගැන ජ්ඞානය — Learn about gems, care, and Sri Lanka's gem heritage</p>
+</div>
+
+<section class="section">
+  <div class="tag-filter">
+    <button class="tag-btn active">All</button>
+    <button class="tag-btn">Gems</button>
+    <button class="tag-btn">Care</button>
+    <button class="tag-btn">History</button>
+    <button class="tag-btn">Jewellery</button>
+    <button class="tag-btn">Buying Guide</button>
+  </div>
+  <div class="articles-full">
+    <div class="article-full-card">
+      <div class="article-full-thumb" style="background:#EBF4FF"><i class="ti ti-diamond" style="color:#185FA5" aria-hidden="true"></i></div>
+      <div class="article-full-body">
+        <div class="article-full-tag">Gems · Buying Guide</div>
+        <div class="article-full-title">How to identify a genuine Ceylon Blue Sapphire</div>
+        <div class="article-full-excerpt">Blue sapphires from Sri Lanka are among the world's most prized gemstones. Here's how to tell the real ones from imitations.</div>
+        <div class="article-meta"><span class="article-date">June 10, 2025</span><span class="article-read">Read more <i class="ti ti-arrow-right" aria-hidden="true"></i></span></div>
+      </div>
+    </div>
+    <div class="article-full-card">
+      <div class="article-full-thumb" style="background:#FAEEDA"><i class="ti ti-sparkles" style="color:#854F0B" aria-hidden="true"></i></div>
+      <div class="article-full-body">
+        <div class="article-full-tag">Care</div>
+        <div class="article-full-title">Caring for your gold jewellery — expert tips from Ratnapura</div>
+        <div class="article-full-excerpt">Gold jewellery lasts a lifetime with proper care. Our master jewellers share their top maintenance secrets.</div>
+        <div class="article-meta"><span class="article-date">May 28, 2025</span><span class="article-read">Read more <i class="ti ti-arrow-right" aria-hidden="true"></i></span></div>
+      </div>
+    </div>
+    <div class="article-full-card">
+      <div class="article-full-thumb" style="background:#EAF3DE"><i class="ti ti-world" style="color:#3B6D11" aria-hidden="true"></i></div>
+      <div class="article-full-body">
+        <div class="article-full-tag">History</div>
+        <div class="article-full-title">Sri Lanka's gem mining history — from ancient kingdoms to today</div>
+        <div class="article-full-excerpt">For over 2,500 years, Sri Lanka has been known as the "Island of Gems." Discover the rich heritage of Ceylon gem mining.</div>
+        <div class="article-meta"><span class="article-date">May 15, 2025</span><span class="article-read">Read more <i class="ti ti-arrow-right" aria-hidden="true"></i></span></div>
+      </div>
+    </div>
+    <div class="article-full-card">
+      <div class="article-full-thumb" style="background:#FBEAF0"><i class="ti ti-diamond" style="color:#993556" aria-hidden="true"></i></div>
+      <div class="article-full-body">
+        <div class="article-full-tag">Gems</div>
+        <div class="article-full-title">Ruby vs Spinel — what's the difference and why it matters</div>
+        <div class="article-full-excerpt">Many historic "rubies" are actually spinels. Learn how to tell these two beautiful red gemstones apart.</div>
+        <div class="article-meta"><span class="article-date">May 2, 2025</span><span class="article-read">Read more <i class="ti ti-arrow-right" aria-hidden="true"></i></span></div>
+      </div>
+    </div>
+    <div class="article-full-card">
+      <div class="article-full-thumb" style="background:#EBF4FF"><i class="ti ti-certificate" style="color:#185FA5" aria-hidden="true"></i></div>
+      <div class="article-full-body">
+        <div class="article-full-tag">Buying Guide</div>
+        <div class="article-full-title">Understanding gem certification — GIA, GGT, and what they mean</div>
+        <div class="article-full-excerpt">A certificate is your guarantee of authenticity. Here's what to look for when buying certified gemstones in Sri Lanka.</div>
+        <div class="article-meta"><span class="article-date">April 18, 2025</span><span class="article-read">Read more <i class="ti ti-arrow-right" aria-hidden="true"></i></span></div>
+      </div>
+    </div>
+    <div class="article-full-card">
+      <div class="article-full-thumb" style="background:#FAEEDA"><i class="ti ti-ring" style="color:#854F0B" aria-hidden="true"></i></div>
+      <div class="article-full-body">
+        <div class="article-full-tag">Jewellery</div>
+        <div class="article-full-title">Choosing the perfect engagement ring gem — a complete guide</div>
+        <div class="article-full-excerpt">From sapphires to diamonds to rubies — explore which gemstone makes the perfect symbol of your love story.</div>
+        <div class="article-meta"><span class="article-date">April 5, 2025</span><span class="article-read">Read more <i class="ti ti-arrow-right" aria-hidden="true"></i></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand"><div class="logo" style="margin-bottom:10px"><i class="ti ti-diamond" style="font-size:20px;color:#B5902A" aria-hidden="true"></i><div><div class="logo-name">Selyn Gems</div><div class="logo-tagline">Gems & Jewellery</div></div></div><div class="footer-desc">Authentic Ceylon gems and handcrafted jewellery since 2008.</div></div>
+    <div class="footer-col"><h4>Shop</h4><a href="shop.html">All products</a><a href="#">Loose gems</a><a href="#">Rings</a></div>
+    <div class="footer-col"><h4>Company</h4><a href="about.html">About us</a><a href="articles.html">Articles</a><a href="contact.html">Contact</a></div>
+    <div class="footer-col"><h4>Help</h4><a href="#">Shipping</a><a href="#">Returns</a><a href="#">Privacy</a></div>
+  </div>
+  <div class="footer-bottom"><div class="footer-copy">© 2025 Selyn Gems · All rights reserved</div><div class="footer-pay"><span class="pay-badge">PayHere</span><span class="pay-badge">Bank Transfer</span></div></div>
+</footer>
+
+<script>
+document.querySelectorAll('.tag-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tag-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
